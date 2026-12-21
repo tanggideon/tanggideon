@@ -9,8 +9,8 @@
  
 <br/>
  
-![Profile Views](https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=PROFILE+VIEWS&color=1d4ed8&style=for-the-badge)
-![Followers](https://img.shields.io/github/followers/YOUR_USERNAME?style=for-the-badge&logo=github&color=0f172a)
+![Profile Views](https://komarev.com/ghpvc/?username=tanggideon&label=PROFILE+VIEWS&color=1d4ed8&style=for-the-badge)
+![Followers](https://img.shields.io/github/followers/tanggideon?style=for-the-badge&logo=github&color=0f172a)
 ![Location](https://img.shields.io/badge/Ghana-Wa%20%2F%20Accra-06b6d4?style=for-the-badge&logo=googlemaps&logoColor=white)
  
 [![Portfolio](https://img.shields.io/badge/Portfolio-Packet%20Journey-1d4ed8?style=for-the-badge&logo=vercel&logoColor=white)](https://YOUR_SITE)
