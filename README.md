@@ -157,9 +157,7 @@ Research on efficient sign detection in **Residue Number Systems**, taken from s
 </div>
  
 <div align="center">
- 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=tanggideon&bg_color=0f172a&color=22d3ee&line=3b82f6&point=ffffff&area=true&hide_border=true)
- 
+  
 </div>
  
 ---
