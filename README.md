@@ -149,16 +149,16 @@ Research on efficient sign detection in **Residue Number Systems**, taken from s
  
 <div align="center">
  
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=22d3ee&icon_color=3b82f6&include_all_commits=true" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=22d3ee&langs_count=8" />
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=tanggideon&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=22d3ee&icon_color=3b82f6&include_all_commits=true" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tanggideon&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=22d3ee&langs_count=8" />
  
-<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true&background=0f172a&ring=22d3ee&fire=3b82f6&currStreakLabel=22d3ee" />
+<img src="https://streak-stats.demolab.com?user=tanggideon&theme=tokyonight&hide_border=true&background=0f172a&ring=22d3ee&fire=3b82f6&currStreakLabel=22d3ee" />
  
 </div>
  
 <div align="center">
  
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=0f172a&color=22d3ee&line=3b82f6&point=ffffff&area=true&hide_border=true)
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=tanggideon&bg_color=0f172a&color=22d3ee&line=3b82f6&point=ffffff&area=true&hide_border=true)
  
 </div>
  
