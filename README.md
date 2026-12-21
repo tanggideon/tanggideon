@@ -194,9 +194,9 @@ Research on efficient sign detection in **Residue Number Systems**, taken from s
  
 I'm always open to talking systems, research, or ideas that could do real good.
  
-[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-0f172a?style=for-the-badge)](https://YOUR_SITE)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_LINKEDIN)
-[![Email](https://img.shields.io/badge/Email-ea4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
+[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-0f172a?style=for-the-badge)](https://gideonbtang.netlify.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/gideontang)
+[![Email](https://img.shields.io/badge/Email-ea4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tanggideon1@gmail.com)
  
 <br/>
  
