@@ -13,7 +13,7 @@
 ![Followers](https://img.shields.io/github/followers/tanggideon?style=for-the-badge&logo=github&color=0f172a)
 ![Location](https://img.shields.io/badge/Ghana-Wa%20%2F%20Accra-06b6d4?style=for-the-badge&logo=googlemaps&logoColor=white)
  
-[![Portfolio](https://img.shields.io/badge/Portfolio-Packet%20Journey-1d4ed8?style=for-the-badge&logo=vercel&logoColor=white)](https://YOUR_SITE)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Packet%20Journey-1d4ed8?style=for-the-badge&logo=vercel&logoColor=white)]([https://gideonbtang.netlify.app/])
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_LINKEDIN)
 [![Email](https://img.shields.io/badge/Email-Say%20Hello-ea4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
  
