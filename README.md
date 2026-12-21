@@ -1,10 +1,4 @@
-<!-- ============================================================
-  GITHUB PROFILE README
-  1. Create a repo named exactly your GitHub username (public)
-  2. Put this file at the root as README.md
-  3. Find & replace: YOUR_USERNAME, YOUR_LINKEDIN, YOUR_EMAIL, YOUR_SITE
-============================================================ -->
- 
+
 <div align="center">
  
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1d4ed8,100:06b6d4&height=220&section=header&text=Gideon%20Tang&fontSize=62&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%C2%B7%20Systems%20%26%20Network%20Builder%20%C2%B7%20Computer%20Science%20Researcher&descSize=16&descAlignY=60&animation=fadeIn" alt="header" />
