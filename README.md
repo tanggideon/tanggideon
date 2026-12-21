@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1d4ed8,100:06b6d4&height=220&section=header&text=Gideon%20Tang&fontSize=62&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%C2%B7%20Systems%20%26%20Network%20Builder%20%C2%B7%20Computer%20Science%20Researcher&descSize=16&descAlignY=60&animation=fadeIn" alt="header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=1d4ed8&height=180&section=header&text=Gideon%20Tang&fontColor=ffffff" alt="Gideon Tang header" />
+
+
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=22D3EE&center=true&vCenter=true&width=700&lines=Team+Lead+%40+Mystical+Digital+Solutions;Building+offline-first+systems+for+real-world+Africa;Researching+sign+detection+in+Residue+Number+Systems;From+Python+to+VHDL%2C+from+packets+to+pixels" alt="Typing SVG" />
